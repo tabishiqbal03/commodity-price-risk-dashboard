@@ -1,0 +1,48 @@
+# Virtual environments
+.venv/
+venv/
+env/
+
+# Python cache and compiled files
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Testing and coverage
+.pytest_cache/
+.coverage
+htmlcov/
+
+# Streamlit local configuration
+.streamlit/
+
+# Environment variables and secrets
+.env
+.env.*
+!.env.example
+
+# Operating-system files
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# IDE and editor settings
+.vscode/
+.idea/
+
+# Jupyter temporary files
+.ipynb_checkpoints/
+
+# Raw downloaded commodity data
+data/raw/*.csv
+
+# Keep the raw data folder in Git
+!data/raw/.gitkeep
+
+# Keep the processed dataset because the dashboard can run from it
+!data/processed/commodity_prices.csv
+!data/processed/.gitkeep
+
+# Temporary files
+*.tmp
+*.log
